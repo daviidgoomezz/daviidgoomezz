@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 262" width="720" height="262" role="img" aria-labelledby="t">
+<title id="t">Terminal de daviidgoomezz: estudiante de Ingeniería Informática en la USAL, interesado en inteligencia artificial y ciberseguridad</title>
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace;font-size:20px}@keyframes show{from{opacity:0}to{opacity:1}}@keyframes type{from{transform:scaleX(0)}to{transform:scaleX(1)}}@keyframes blink{50%{opacity:0}}.s0{animation:show .01s 0.40s both}.r0{transform-origin:316px 0;animation:type 0.54s steps(6) 0.90s both}.s1{animation:show .2s 1.74s both}.s2{animation:show .01s 2.44s both}.r2{transform-origin:316px 0;animation:type 1.53s steps(17) 2.94s both}.s3{animation:show .2s 4.77s both}.s4{animation:show .01s 5.47s both}.cur{animation:blink 1.1s step-end infinite}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><clipPath id="c0"><rect class="r0" x="316" y="64" width="74" height="28"/></clipPath><clipPath id="c2"><rect class="r2" x="316" y="138" width="206" height="28"/></clipPath><clipPath id="w"><rect width="720" height="262" rx="12"/></clipPath></defs>
+<g clip-path="url(#w)"><rect width="720" height="262" fill="#ffffff"/><rect width="720" height="42" fill="#f6f8fa"/><path d="M0 42H720" stroke="#d0d7de"/></g>
+<rect x=".5" y=".5" width="719" height="261" rx="11.5" fill="none" stroke="#d0d7de"/>
+<circle cx="26" cy="21" r="6.5" fill="#ff5f57"/><circle cx="48" cy="21" r="6.5" fill="#febc2e"/><circle cx="70" cy="21" r="6.5" fill="#28c840"/><text x="360.0" y="27" text-anchor="middle" style="font-size:15px" fill="#59636e">daviidgoomezz</text>
+<text x="28" y="84" fill="#1a7f37" textLength="276" lengthAdjust="spacingAndGlyphs" class="s0">daviidgoomezz@github:~$</text>
+<g clip-path="url(#c0)"><text x="316" y="84" fill="#1f2328" textLength="72" lengthAdjust="spacingAndGlyphs" >whoami</text></g>
+<text x="28" y="118" fill="#1f2328" textLength="564" lengthAdjust="spacingAndGlyphs" class="s1">estudiante de Ingeniería Informática en la USAL</text>
+<text x="28" y="158" fill="#1a7f37" textLength="276" lengthAdjust="spacingAndGlyphs" class="s2">daviidgoomezz@github:~$</text>
+<g clip-path="url(#c2)"><text x="316" y="158" fill="#1f2328" textLength="204" lengthAdjust="spacingAndGlyphs" >cat intereses.txt</text></g>
+<text x="28" y="192" fill="#1f2328" textLength="480" lengthAdjust="spacingAndGlyphs" class="s3">inteligencia artificial y ciberseguridad</text>
+<text x="28" y="232" fill="#1a7f37" textLength="276" lengthAdjust="spacingAndGlyphs" class="s4">daviidgoomezz@github:~$</text>
+<g class="s4"><rect class="cur" x="316" y="215" width="11" height="22" fill="#0969da"/></g>
+</svg>
