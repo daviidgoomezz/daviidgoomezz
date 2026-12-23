@@ -33,3 +33,4 @@ FIN PROYECTOS -->
 ### 📫 Contacto
 
 [LinkedIn](https://www.linkedin.com/in/daviidgoomezz/)
+[X](https://x.com/daviidgoomezz_)
